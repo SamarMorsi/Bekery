@@ -1,0 +1,365 @@
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0px; 
+    font-family: "Alegreya Sans", serif ; 
+} 
+span , a {
+    display: inline-block;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style-type: none;
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: "Alegreya", serif;
+}
+/* Home */
+.Home{
+  height: 100vh;
+  padding-top: 20px;
+  background-image:url("../image/drew-coffman-1872.jpg");
+  background-size:cover;
+  background-position: 100%;
+}
+.title-home{
+    text-align: center;
+}
+
+
+.learn{
+    border:2px solid #8e7754 ;
+    background-color:#8e7754 ;
+    color: white;
+    padding: 10px 17px;
+    display: inline-block;
+    font-size: 14px;
+    margin: 30px 2px;
+    cursor: pointer;
+}
+.contact-us{
+    border: 2px solid ;
+    background-color: transparent;
+    color: white;
+    padding:10px 17px ;
+    display: inline-block;
+    font-size: 14px;
+    margin: 30px 2px;
+    cursor: pointer;
+}
+/* .Navbar */
+
+
+.navbar{
+  
+    padding: 5px;
+   margin-bottom:250px;
+}
+.navbar img{
+    width: 15%;
+    float: left;
+}
+.container-home{
+    width: 90%;
+    margin: 0px auto;
+
+}
+.navbar ul{
+    
+    padding-top: 10px;
+   
+    float:right;
+}
+.navbar ul li{   
+    display:inline-block;
+    margin: 0px 20px;   
+}
+
+.top-hading{
+    color: white;
+    margin: 40px;
+    font: 22px ;
+    
+}
+.Home h1{
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+    font: 34px ;
+    
+
+}
+.bottom-hading{
+    color: white;
+    margin: 40px;
+}
+/* # Who we are? */
+Who-we-are{
+  height: 100vh;
+  padding-top: 20px;
+  
+}
+.container-who{
+    width: 90%;
+    margin: 0px auto;
+
+}
+ .title-who{
+   display: inline-block;
+   width: 100%;  
+padding-top: 50px;
+ } 
+.photo{    
+ display: inline-block;
+ width: 45%;
+ vertical-align: middle;
+ 
+}
+.photo img{
+    width: 100%;
+}
+
+.contact{
+ padding: 10%;
+ width: 45%;
+ display:inline-block;
+ vertical-align: middle;
+ font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ 
+}
+.contact p{
+    text-align: left;
+    white-space: nowrap;
+}
+
+li{
+  color: #686868;
+  padding: 15px 0px 15px 52px;
+  text-align: left;
+}
+.contact img{
+    width: 30px;
+    text-align: left;
+}
+
+/* *our location */
+.Our-Location{
+    background-color:rgb(238, 235, 235);
+    height:100vh;
+    padding-top: 20px;
+}
+ .container-location{
+    
+    width: 90%;
+    margin: 0px auto;
+ }   
+ .title-location{
+    width: 100%;
+    display: inline-block;
+    
+    padding-top: 50px;
+    
+ }
+ .location-contant{
+    display: inline-block;
+    width: 50%;
+    text-align: left;
+    vertical-align: middle;
+ }
+ .location-image{
+    
+    display: inline-block;
+    width: 45%;
+    vertical-align: middle;
+ }
+ .location-image img{
+    width: 100%;
+ }
+ .location-contant p{
+    text-align: left;
+ }
+
+
+/* * Our Baking Style */
+.Our-Baking{
+     
+    padding-top: 20px;
+    height: 100vh;
+}
+.container-our{
+    width: 90%;
+    margin: 0px auto;
+
+}
+.title-baking{
+   
+    text-align: center;
+}
+.title h2{
+    margin-top: 0px;
+}
+.card{
+   
+    float:left;
+}
+
+.card{    
+     width: 33%; 
+    display: inline-block;  
+    
+}
+.card img{
+    width: 100%;  
+}
+
+.card > div{
+    padding: 20px;  
+}
+
+ .card{    
+    width: 33%;
+     display: inline-block;  
+ } 
+ 
+.card img{
+    width: 100%; 
+}
+
+.card > div{
+    padding: 20px; 
+}
+
+.card{    
+    width: 33%;
+    display: inline-block;
+}
+
+.card img{
+    width: 100%;
+   
+}
+
+.card> div{
+    padding: 20px; 
+}
+
+h3{
+    text-align: center;
+}
+p{
+    text-align: center;
+    color:dimgray;
+}
+.clear-fix{
+    clear: both;
+}
+/* *contact information */
+.Contact-Information{
+    padding-top: 20px;
+    height: 100vh;
+    background-color: lightgray;
+}
+.container-information{
+    width: 90%;
+    margin: 0px auto;
+}
+.title-information{
+    text-align: center;
+    padding-top: 50px;
+}
+.information-contact{ 
+    width: 45%;
+    float: left;
+    font-size: large;
+    text-align: left;
+}
+.information-contact p{
+    text-align: left;
+   
+}
+h4{
+    color: #686868;
+}
+.mab{
+    float:right
+
+}
+.icon-list img{
+    width: 30px;
+    text-align: left;
+}
+/* end section */
+.end-section{
+    background-color:#403d38;
+    padding-top: 50px ;
+    padding-bottom: 50px;
+    
+}
+.container-end{
+    width: 90%;
+    margin: 0px auto;
+}
+.card-end h3{
+    text-align: left;
+}
+
+.card-end{
+    float: left;   
+   
+}
+.card-end{
+    width: 25%;
+   color: white;
+
+}
+.card-end p{
+    color:#969696; 
+    text-align: left;
+    text-decoration:underline ;
+    text-underline-offset: 12px;
+}
+.card-end h4{
+    color:#969696 ;
+}
+
+/* logo end */
+.Logo-end{
+    background-color: #353330;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    
+}
+.container-logo{
+    width: 90%;
+    margin: 0px auto;
+}
+.title-logo{
+    text-align: center;   
+}
+.content-logo{
+    color: #777;
+   
+}
+.link{
+    text-align: center;
+    
+}
+
+.link-end ul li{
+    
+    display: inline-block;
+    margin:0px 0px;
+    
+    
+    
+}
+.link-end img{
+    width: 30px;
+   text-align: center;
+  
+}
